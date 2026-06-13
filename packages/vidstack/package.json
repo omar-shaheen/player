@@ -55,7 +55,7 @@
     "compute-scroll-into-view": "^3.1.0",
     "dashjs": "^4.7.4",
     "es-module-lexer": "^1.5.4",
-    "esbuild": "^0.23.0",
+    "esbuild": "^0.28.1",
     "fscreen": "^1.2.0",
     "get-tsconfig": "^4.7.6",
     "hls.js": "^1.5.14",

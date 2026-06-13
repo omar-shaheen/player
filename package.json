@@ -24,7 +24,7 @@
     "@types/node": "^18.19.43",
     "chokidar": "^3.6.0",
     "enquirer": "^2.4.1",
-    "esbuild": "^0.23.0",
+    "esbuild": "^0.28.1",
     "execa": "^6.1.0",
     "fs-extra": "^11.2.0",
     "git-cliff": "^1.4.0",
